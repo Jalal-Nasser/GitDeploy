@@ -73,13 +73,13 @@ export default function PaymentPage() {
                             {/* Features Summary */}
                             <div className="flex flex-wrap gap-3 mb-8 justify-center">
                                 <span className="flex items-center text-xs text-slate-400 bg-slate-800/50 px-2 py-1 rounded">
-                                    <Check className="w-3 h-3 mr-1 text-green-500" /> Unlimited Storage
+                                    <Check className="w-3 h-3 mr-1 text-primary" /> Unlimited Storage
                                 </span>
                                 <span className="flex items-center text-xs text-slate-400 bg-slate-800/50 px-2 py-1 rounded">
-                                    <Check className="w-3 h-3 mr-1 text-green-500" /> Cloud Sync
+                                    <Check className="w-3 h-3 mr-1 text-primary" /> Cloud Sync
                                 </span>
                                 <span className="flex items-center text-xs text-slate-400 bg-slate-800/50 px-2 py-1 rounded">
-                                    <Check className="w-3 h-3 mr-1 text-green-500" /> Priority Support
+                                    <Check className="w-3 h-3 mr-1 text-primary" /> Priority Support
                                 </span>
                             </div>
 

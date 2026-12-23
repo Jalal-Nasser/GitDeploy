@@ -184,7 +184,7 @@
     height: 8px;
     flex: 0 0 auto;
     border-radius: 999px;
-    background: var(--color-pg-mint);
+    background: var(--color-pg-purple);
 }
 
 .pg-hero-title {
@@ -328,7 +328,7 @@
     display: inline-flex;
     align-items: center;
     gap: 0.45rem;
-    color: var(--color-pg-mint);
+    color: var(--color-pg-purple);
     font-size: 0.62rem;
 }
 
@@ -366,9 +366,9 @@
     height: 38px;
     flex: 0 0 auto;
     place-items: center;
-    border: 1px solid color-mix(in srgb, var(--color-pg-mint) 55%, transparent);
+    border: 1px solid color-mix(in srgb, var(--color-pg-purple) 55%, transparent);
     border-radius: 9px;
-    color: var(--color-pg-mint);
+    color: var(--color-pg-purple);
 }
 
 .pg-hero-visual-foot > div:nth-child(2) {
@@ -389,7 +389,7 @@
 }
 
 .pg-hero-visual-foot > svg {
-    color: var(--color-pg-mint);
+    color: var(--color-pg-purple);
 }
 
 .pg-hero-bottomline {
@@ -551,9 +551,9 @@
     height: 42px;
     flex: 0 0 auto;
     place-items: center;
-    border: 1px solid color-mix(in srgb, var(--color-pg-mint) 55%, transparent);
+    border: 1px solid color-mix(in srgb, var(--color-pg-purple) 55%, transparent);
     border-radius: 9px;
-    color: var(--color-pg-mint);
+    color: var(--color-pg-purple);
 }
 
 .pg-security-note p {
@@ -569,7 +569,7 @@
 }
 
 .pg-security-note-tag {
-    color: var(--color-pg-mint);
+    color: var(--color-pg-purple);
     font-size: 0.72rem;
     letter-spacing: 0.1em;
 }
@@ -589,7 +589,7 @@
 }
 
 .pg-eyebrow-light {
-    color: var(--color-pg-mint);
+    color: var(--color-pg-purple);
 }
 
 .pg-tour-heading h2 {
@@ -597,7 +597,7 @@
 }
 
 .pg-tour-heading h2 span {
-    color: var(--color-pg-mint);
+    color: var(--color-pg-purple);
 }
 
 .pg-tour-heading > p {
@@ -642,7 +642,7 @@
     align-items: center;
     gap: 0.55rem;
     margin: 0 0 1.1rem;
-    color: var(--color-pg-mint);
+    color: var(--color-pg-purple);
     font-size: 0.68rem;
     letter-spacing: 0.09em;
 }
@@ -674,7 +674,7 @@
 }
 
 .pg-tour-points li svg {
-    color: var(--color-pg-mint);
+    color: var(--color-pg-purple);
 }
 
 .pg-tour-frame {
@@ -704,7 +704,7 @@
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
-    color: var(--color-pg-mint);
+    color: var(--color-pg-purple);
 }
 
 .pg-frame-status > span {
@@ -736,10 +736,10 @@
     background-color: var(--color-pg-ink);
     background-image:
         radial-gradient(circle at 9% 19%, color-mix(in srgb, var(--color-pg-paper) 78%, transparent) 0.8px, transparent 1.5px),
-        radial-gradient(circle at 24% 73%, color-mix(in srgb, var(--color-pg-mint) 75%, transparent) 0.8px, transparent 1.5px),
+        radial-gradient(circle at 24% 73%, color-mix(in srgb, var(--color-pg-purple) 75%, transparent) 0.8px, transparent 1.5px),
         radial-gradient(circle at 43% 31%, color-mix(in srgb, var(--color-pg-paper) 70%, transparent) 0.7px, transparent 1.4px),
         radial-gradient(circle at 63% 82%, color-mix(in srgb, var(--color-pg-paper) 76%, transparent) 0.8px, transparent 1.5px),
-        radial-gradient(circle at 87% 16%, color-mix(in srgb, var(--color-pg-mint) 72%, transparent) 0.8px, transparent 1.5px),
+        radial-gradient(circle at 87% 16%, color-mix(in srgb, var(--color-pg-purple) 72%, transparent) 0.8px, transparent 1.5px),
         linear-gradient(135deg, var(--color-pg-ink), color-mix(in srgb, var(--color-pg-ink) 82%, var(--color-pg-cobalt)));
     color: var(--color-pg-paper);
 }
@@ -789,14 +789,14 @@
     height: 42px;
     flex: 0 0 auto;
     place-items: center;
-    border: 1px solid color-mix(in srgb, var(--color-pg-mint) 50%, transparent);
+    border: 1px solid color-mix(in srgb, var(--color-pg-purple) 50%, transparent);
     border-radius: 10px;
-    color: var(--color-pg-mint);
+    color: var(--color-pg-purple);
 }
 
 .pg-premium-kicker {
     margin: 0 0 0.2rem;
-    color: var(--color-pg-mint);
+    color: var(--color-pg-purple);
     font-size: 0.62rem;
     letter-spacing: 0.1em;
 }
@@ -851,7 +851,7 @@
 .pg-premium-benefits li svg {
     flex: 0 0 auto;
     margin-top: 0.1rem;
-    color: var(--color-pg-mint);
+    color: var(--color-pg-purple);
 }
 
 .pg-premium-cta {
@@ -929,7 +929,7 @@
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
-    color: var(--color-pg-mint);
+    color: var(--color-pg-purple);
     font-size: 0.86rem;
     font-weight: 650;
     text-decoration: none;
@@ -965,7 +965,7 @@
 }
 
 .pg-footer-column a:hover {
-    color: var(--color-pg-mint);
+    color: var(--color-pg-purple);
 }
 
 .pg-footer-bottom {
@@ -1010,8 +1010,8 @@
 }
 
 .pg-footer-attributions a:hover {
-    border-color: var(--color-pg-mint);
-    color: var(--color-pg-mint);
+    border-color: var(--color-pg-purple);
+    color: var(--color-pg-purple);
 }
 
 .pg-scroll-top {
@@ -1042,7 +1042,7 @@
 .pg-header summary:focus-visible,
 .pg-footer a:focus-visible,
 .pg-scroll-top:focus-visible {
-    outline: 3px solid var(--color-pg-mint);
+    outline: 3px solid var(--color-pg-purple);
     outline-offset: 3px;
 }
 

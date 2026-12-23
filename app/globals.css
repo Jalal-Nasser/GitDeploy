@@ -17,7 +17,7 @@
   --color-pg-ink: #102436;
   --color-pg-steel: #526b7e;
   --color-pg-cobalt: #2f63d6;
-  --color-pg-mint: #49b690;
+  --color-pg-purple: var(--color-primary);
 }
 
 :root {

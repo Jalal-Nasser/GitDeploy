@@ -6,7 +6,6 @@ const productLinks = [
     { label: "Features", href: "/passgen#features" },
     { label: "Interface tour", href: "/passgen#tour" },
     { label: "Download PassGen", href: "/passgen#download" },
-    { label: "Let's Pray", href: "/lets-pray" },
 ];
 
 const resourceLinks = [
