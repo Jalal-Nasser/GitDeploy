@@ -5,7 +5,6 @@ import { ArrowUpRight } from "lucide-react";
 const productLinks = [
     { label: "Features", href: "/passgen#features" },
     { label: "Interface tour", href: "/passgen#tour" },
-    { label: "Plans", href: "/passgen/pricing" },
     { label: "Download PassGen", href: "/passgen#download" },
     { label: "Let's Pray", href: "/lets-pray" },
 ];
@@ -37,6 +36,7 @@ export function Footer() {
                         {productLinks.map((link) => (
                             <li key={link.href}><Link href={link.href}>{link.label}</Link></li>
                         ))}
+                        <li><a href="https://buy.polar.sh/polar_cl_Mx8gK1hRBp7XjCNUW73gpIGOreTLVOn5qDGl92ZuTEh" target="_blank" rel="noopener noreferrer">PassGen Premium</a></li>
                     </ul>
                 </div>
 

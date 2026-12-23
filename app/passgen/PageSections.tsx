@@ -4,6 +4,7 @@ import {
     ArrowUpRight,
     Check,
     Cloud,
+    Crown,
     Database,
     KeyRound,
     LockKeyhole,
@@ -274,10 +275,25 @@ export function DownloadSection({ downloadCount }: DownloadProps) {
                         <StoreLinks />
                         <DownloadProof downloadCount={downloadCount} />
                     </div>
-                    <div className="pg-download-mark" aria-hidden="true">
-                        <Image src="/passgen-logo.png" alt="" width={112} height={112} />
-                        <span className="font-mono">LOCAL FIRST<br />PRIVATE ALWAYS</span>
-                    </div>
+                    <aside className="pg-premium-card" aria-labelledby="pg-premium-title">
+                        <div className="pg-premium-heading">
+                            <span className="pg-premium-icon"><Crown size={19} aria-hidden="true" /></span>
+                            <div>
+                                <p className="pg-premium-kicker font-mono">PASSGEN / PREMIUM</p>
+                                <h3 id="pg-premium-title">PassGen Premium</h3>
+                            </div>
+                        </div>
+                        <p className="pg-premium-price"><strong>$40</strong><span>one-time payment</span></p>
+                        <ul className="pg-premium-benefits">
+                            <li><Check size={16} aria-hidden="true" /><span>Unlimited passwords</span></li>
+                            <li><Check size={16} aria-hidden="true" /><span>Cloud sync: Google Drive, OneDrive, S3 and Supabase</span></li>
+                            <li><Check size={16} aria-hidden="true" /><span>Vault backup and restore</span></li>
+                            <li><Check size={16} aria-hidden="true" /><span>Unlimited developer tools</span></li>
+                        </ul>
+                        <a className="pg-premium-cta" href="https://buy.polar.sh/polar_cl_Mx8gK1hRBp7XjCNUW73gpIGOreTLVOn5qDGl92ZuTEh" target="_blank" rel="noopener noreferrer">
+                            Buy Premium — $40 <ArrowUpRight size={17} aria-hidden="true" />
+                        </a>
+                    </aside>
                 </div>
                 <div className="pg-download-footnote">
                     <span><ArrowDownToLine size={15} aria-hidden="true" /> Available from the Microsoft Store</span>

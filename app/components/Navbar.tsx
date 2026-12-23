@@ -8,7 +8,6 @@ import { ArrowUpRight, Menu } from "lucide-react";
 const productLinks = [
     { label: "Features", href: "/passgen#features" },
     { label: "Interface", href: "/passgen#tour" },
-    { label: "Plans", href: "/passgen/pricing" },
     { label: "Let's Pray", href: "/lets-pray" },
 ];
 
