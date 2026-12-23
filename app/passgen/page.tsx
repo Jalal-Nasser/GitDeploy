@@ -49,7 +49,7 @@ export default function PassGenPage() {
             <Hero downloadCount={downloadCount} />
             <Features />
             <Interface />
-            <Pricing />
+
             <DownloadSection downloadCount={downloadCount} />
         </main>
     );
@@ -609,8 +609,6 @@ function Interface() {
         </section>
     );
 }
-
-
 
 
 
