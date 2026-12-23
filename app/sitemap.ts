@@ -17,22 +17,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
             priority: 0.8,
         },
         {
-            url: `${baseUrl}/passgen/pricing`,
-            lastModified: new Date(),
-            changeFrequency: 'weekly',
-            priority: 0.8,
-        },
-        {
             url: `${baseUrl}/passgen/payment`,
             lastModified: new Date(),
             changeFrequency: 'monthly',
             priority: 0.5,
-        },
-        {
-            url: `${baseUrl}/lets-pray`,
-            lastModified: new Date(),
-            changeFrequency: 'weekly',
-            priority: 0.7,
         },
     ];
 }

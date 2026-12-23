@@ -71,7 +71,7 @@ export const PricingCard = ({
             <div className="flex-1 space-y-3">
                 {features.map((feature, index) => (
                     <div key={index} className="flex items-start text-sm text-slate-300">
-                        <Check className="w-4 h-4 text-green-500 mr-3 mt-0.5 shrink-0" />
+                        <Check className="w-4 h-4 text-primary mr-3 mt-0.5 shrink-0" />
                         <span>{feature}</span>
                     </div>
                 ))}

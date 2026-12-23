@@ -26,7 +26,7 @@ const rows: ComparisonRow[] = [
 
 export const ComparisonTable = () => {
     const renderCell = (value: boolean | string) => {
-        if (value === true) return <Check className="w-5 h-5 text-green-500 mx-auto" />;
+        if (value === true) return <Check className="w-5 h-5 text-primary mx-auto" />;
         if (value === false) return <Minus className="w-5 h-5 text-slate-600 mx-auto" />;
         if (value === "Coming Soon") return <span className="text-xs text-slate-500 bg-slate-800/50 px-2 py-1 rounded-full">Coming Soon</span>;
         return <span className="text-sm text-slate-300">{value}</span>;

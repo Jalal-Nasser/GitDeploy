@@ -9,6 +9,17 @@
   --color-primary: #a855f7;
 }
 
+@theme inline {
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-inter);
+  --color-pg-paper: #f1f5f9;
+  --color-pg-ink: #102436;
+  --color-pg-steel: #526b7e;
+  --color-pg-cobalt: #2f63d6;
+  --color-pg-purple: var(--color-primary);
+}
+
 :root {
   --foreground-rgb: 255, 255, 255;
   --background-start-rgb: 8, 5, 23;
