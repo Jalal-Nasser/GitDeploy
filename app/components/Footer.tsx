@@ -19,7 +19,6 @@ export function Footer() {
                                 />
                             </div>
                             <div className="leading-tight text-start">
-                                <span className="text-xl font-bold tracking-tight text-[#f959ca] drop-shadow-[0_2px_10px_rgba(249,89,202,0.6)]">mDeploy</span>
                                 <span className="block text-xs font-medium text-white drop-shadow-[0_1px_5px_rgba(255,255,255,0.5)] opacity-90">Professional Deployment Services</span>
                             </div>
                         </Link>
